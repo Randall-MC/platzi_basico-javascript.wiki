@@ -85,6 +85,22 @@ Define si prefieres...
 
 ## Identifica tus palabras clave (Keyword)
 
-Una palabra clave hace referencia a esa habilidad, conocimiento o experiencia que te va a diferenciar con base en tu objetivo profesional. Son esas palabras que los reclutadores van a utiliZar para encontrarte.
+Las palabras clave hacen referencia a la habilidades o competencias necesarias para ocupar un rol dentro de una empresa-. Dominarlas significa ser visible en las campañas de reclutamiento.
 
-Recuerda evitar el *keyword stuffing*, que es cuando abusas de una palabra clave para llenar tu CV. Algu
+### Identifica tus palabras clave
+
+1. **Buscar ofertas de empleo similares**  
+Buscar en LinkedIn propuestas similares a lo que queremos, con el fin de leer y sacar una lista de las *Keywords*, que nos ayuden a aparecer en el radar de los reclutadores.
+
+2. **Comparar**  
+Puedes utilizar la herramienta *Jobscan* que te permite comparar tu CV con el de otras personas con el mismo perfil para darnos feedback.
+
+3. **Formalizar la brecha de debilidades**  
+En la búsqueda de palabras clave para nuestro perfil nos encontraremos con habilidades que no podremos añadir, ya que no contamos con las mismas. En este caso, lo que debemos hacer es diseñar un plan que nos ayude a desarrollar dichas habilidades.
+
+4. **Usa el Lenguaje corporativo**  
+Es la manera usual de comunicación de la starup o empresa que tienes como objetivo. Investigar y leer a la empresa te ayudará a conocer su lenguaje y demostrará que ya la conoces.
+
+---
+
+
